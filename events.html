@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverbend Yoga Studio | Events</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Riverbend Yoga Studio</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+    </nav>
+</header>
+
+<main>
+
+    <section>
+        <h2>Monthly Workshops</h2>
+
+        <ul>
+            <li>Breathwork Basics - January 8, 10:00 AM</li>
+            <li>Mindful Movement Workshop - January 15, 11:00 AM</li>
+            <li>Stress Relief and Relaxation Workshop - January 22, 9:00 AM</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Featured Workshop</h2>
+
+        <figure>
+            <img src="images/yoga-workshop_c.png"
+                 alt="Participants attending a wellness yoga workshop">
+
+            <figcaption>
+                Monthly wellness workshops help students deepen their practice
+                while connecting with a supportive community.
+            </figcaption>
+        </figure>
+    </section>
+
+    <section>
+        <h2>Request a Spot</h2>
+
+        <form action="#" method="post">
+
+            <label for="name">Name:</label>
+            <input type="text"
+                   id="name"
+                   name="name"
+                   required>
+
+            <label for="email">Email:</label>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   required>
+
+            <label for="interest">Class or Event Interest:</label>
+            <select id="interest" name="interest">
+                <option>Gentle Yoga</option>
+                <option>Vinyasa Flow</option>
+                <option>Restorative Yoga</option>
+                <option>Workshop</option>
+            </select>
+
+            <label for="experience">Experience Level:</label>
+            <select id="experience" name="experience">
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+            </select>
+
+            <fieldset>
+                <legend>Preferred Contact Method</legend>
+
+                <input type="radio"
+                       id="emailContact"
+                       name="contactMethod"
+                       value="Email">
+
+                <label for="emailContact">Email</label>
+
+                <input type="radio"
+                       id="phoneContact"
+                       name="contactMethod"
+                       value="Phone">
+
+                <label for="phoneContact">Phone</label>
+            </fieldset>
+
+            <label for="message">Message:</label>
+            <textarea id="message"
+                      name="message"
+                      rows="5"></textarea>
+
+            <input type="submit" value="Request a Spot">
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
