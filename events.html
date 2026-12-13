@@ -132,5 +132,38 @@
     <p>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</p>
 </footer>
 
+    <script>
+const classes = [
+    "Gentle Yoga",
+    "Vinyasa Flow",
+    "Restorative Yoga",
+    "Workshop"
+];
+
+function savePreference() {
+    const selection = document.getElementById("classPreference").value;
+
+    if (classes.includes(selection)) {
+        localStorage.setItem("preferredClass", selection);
+        displayPreference();
+    } else {
+        document.getElementById("savedMessage").textContent =
+            "Please select a class first.";
+    }
+}
+
+function displayPreference() {
+    const saved = localStorage.getItem("preferredClass");
+
+    if (saved && classes.includes(saved)) {
+        document.getElementById("classPreference").value = saved;
+
+        document.getElementById("savedMessage").textContent =
+            "Your saved interest: " + saved;
+    }
+}
+
+document.addEventListener("DOMContentLoaded", displayPreference);
+</script>
 </body>
 </html>
