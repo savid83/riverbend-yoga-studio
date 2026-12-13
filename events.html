@@ -165,6 +165,41 @@ function displayPreference() {
 }
 
 document.addEventListener("DOMContentLoaded", displayPreference);
-</script>
+function validateForm(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name");
+    const email = document.getElementById("email");
+    const nameError = document.getElementById("nameError");
+    const emailError = document.getElementById("emailError");
+
+    let isValid = true;
+
+    nameError.textContent = "";
+    emailError.textContent = "";
+
+    if (name.value.trim().length < 2) {
+        nameError.textContent =
+            "Please enter your name using at least 2 characters.";
+        isValid = false;
+    }
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(email.value.trim())) {
+        emailError.textContent =
+            "Please enter a valid email address.";
+        isValid = false;
+    }
+
+    if (isValid) {
+        alert("Your information has been validated successfully!");
+    }
+}
+
+document.getElementById("interestForm")
+    .addEventListener("submit", validateForm);
+    
+    </script>
 </body>
 </html>
