@@ -46,6 +46,27 @@
     </section>
 
     <section>
+    <h2>Class Interest Tracker</h2>
+
+    <p>Select a yoga class you are interested in.</p>
+
+    <label for="classPreference">Choose a Class:</label>
+
+    <select id="classPreference">
+        <option value="">Select a class</option>
+        <option value="Gentle Yoga">Gentle Yoga</option>
+        <option value="Vinyasa Flow">Vinyasa Flow</option>
+        <option value="Restorative Yoga">Restorative Yoga</option>
+        <option value="Workshop">Workshop</option>
+    </select>
+
+    <button type="button" onclick="savePreference()">
+        Save Preference
+    </button>
+
+    <p id="savedMessage" aria-live="polite"></p>
+</section>
+
         <h2>Request a Spot</h2>
 
         <form action="#" method="post">
